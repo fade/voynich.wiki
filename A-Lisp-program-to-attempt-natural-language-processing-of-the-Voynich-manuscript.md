@@ -8,7 +8,7 @@ To test this theory, we used an existing digital transcription method and Truety
 
 Our assumption is that the spelling is irregular, not unlike Shakespearean-era English where the same word could be spelled in a number of ways, arbitrarily. Even Standard Manchu has numerous spelling and pronunciation variants within the same dialect.
 
-Banasik's notes have some omissions and ambiguities. Some of glyphs he identified don't actually occur in the manuscript, and some of his glyph-to-sound associations may have been guesses. So far, the output reads like a half-solved cryptoquote in a rare moribund language. Still, we were half expecting noise and instead found a possible signal in the output.
+Banasik's notes have some omissions and ambiguities. Some of glyphs he identified don't actually occur in the manuscript, and some of his glyph-to-sound associations may have been guesses. So far, the output reads like a half-solved cryptoquote in a an obscure moribund language. Still, we were half expecting noise and instead found a possible signal in the output.
 
 The results thus far are inconclusive, but we were surprised that a simple matrix algorithm could have produced so many phonetic matches for a known natural language. We spent a good deal of time comparing the exhaustive glyph forms included in Glenn Claston's Voynich 101 Truetype font with Banasik's notes, and and made a few educated guesses to create the "transgonkulator" matrix, based on our recent studies of the Manchu language and available reference material.
 
