@@ -2,9 +2,9 @@ Wikipedia article on the Voynich manuscript: https://en.wikipedia.org/wiki/Voyni
 
 Has the Voynich manuscript eluded translation by scholars and code-breakers simply because it spent most of its life in the hands of Western Europeans who were largely ignorant of Asian languages?
 
-An existing but unverified theory by Zbigniew Banasik proposes that the manuscript is written in a rare (possibly unique) phonetic rendering of an early dialect of the Manchu language (Jurchen) with some loan-words also possibly rendered phonetically: http://www.ic.unicamp.br/~stolfi/voynich/04-05-20-manchu-theo/
+An existing but unverified theory by Zbigniew Banasik proposes that the manuscript is written in a rare (possibly unique) phonetic rendering of an early dialect of the Manchu language (Jurchen) with some loan-words also possibly rendered phonetically. The details of Banasik's theory can be read here: http://www.ic.unicamp.br/~stolfi/voynich/04-05-20-manchu-theo/
 
-To test this theory, we used an existing digital transcription method and Truetype font (Glenn Claston's "Voynich 101" system http://deepsky.com/~merovech/voynich/voyn_101.zip ) and a Lisp program ("voynich", a.k.a. the "transgonkulator") to create a phonetic transliteration based on Banasik's hand-written glyph-to-phoneme matrix.
+To test this theory, we used an existing digital transcription method and Truetype font (Glenn Claston's "Voynich 101" system) and a Lisp program (this project, "voynich", a.k.a. the "transgonkulator") to create a phonetic transliteration based on Banasik's hand-written glyph-to-phoneme matrix. Glenn Claston's transcription and Truetype font can be downloaded here: http://deepsky.com/~merovech/voynich/voyn_101.zip
 
 Our assumption is that the spelling is irregular, not unlike Shakespearean-era English where the same word could be spelled in a number of ways, arbitrarily. Even Standard Manchu has numerous spelling and pronunciation variants within the same dialect.
 
