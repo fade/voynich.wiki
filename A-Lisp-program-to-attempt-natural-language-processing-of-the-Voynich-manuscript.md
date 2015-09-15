@@ -1,4 +1,4 @@
-A Lisp program to attempt natural language processing of the Voynich manuscript
+
 
 Wikipedia article on the Voynich manuscript: https://en.wikipedia.org/wiki/Voynich_manuscript
 
